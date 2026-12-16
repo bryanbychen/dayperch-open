@@ -1,6 +1,22 @@
 # Dayperch
 
+**Windows 桌面日历组件与本机待办 / Windows desktop calendar widget and local task planner**
+
+[下载 1.0 Windows x64 ZIP / Download 1.0](https://github.com/bryanbychen/dayperch-open/releases/download/v1.0.0/Dayperch-1.0.0-win-x64.zip) · [SHA-256 校验 / Checksum](https://github.com/bryanbychen/dayperch-open/releases/download/v1.0.0/Dayperch-1.0.0-win-x64.zip.sha256) · [最新发布 / Latest release](https://github.com/bryanbychen/dayperch-open/releases/latest)
+
 [简体中文](#简体中文) · [English](#english) · [使用手册](docs/manual.md) · [English guide](docs/manual.en.md)
+
+## 实机截图 / Windows screenshots
+
+Dayperch 1.0 的 Windows 界面，使用虚构日程。独立组件放在自制演示背景上。 / Dayperch 1.0’s Windows UI with sample data. The standalone widget is shown on a custom demo background.
+
+**深色 Rust 周历：待办收件箱与时间块 / Dark + Rust week view: task inbox and time blocking**
+
+![Rust 深色周历，同屏显示分类日程、待办收件箱和已排时间块。 Dark Rust week view with color-coded events, a task inbox, and a scheduled task block.](docs/screenshots/windows-v1.0.0-week-view.png)
+
+**浅色 Azure 桌面组件：今日议程与待办 / Light + Azure desktop widget: today’s agenda and tasks**
+
+![浅色 Azure 独立桌面组件，显示日期、示例日程和一条待办。 Standalone light Azure desktop widget showing dates, sample events, and a task.](docs/screenshots/windows-v1.0.0-desktop-widget.png)
 
 ## 简体中文
 
