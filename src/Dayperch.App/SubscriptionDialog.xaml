@@ -1,0 +1,109 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<Window x:Class="Dayperch.App.SubscriptionDialog" x:ClassModifier="internal"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:Dayperch.App"
+ WindowStartupLocation="CenterOwner" ResizeMode="NoResize" ShowInTaskbar="False"
+ Width="508" SizeToContent="Height" MaxHeight="620" Title="{DynamicResource Sync.Subscribe}"
+ FontFamily="{DynamicResource UiFamily}" FontSize="14" Background="{DynamicResource Surface}"
+ Foreground="{DynamicResource Text}" UseLayoutRounding="True">
+ <Window.Resources>
+  <Style x:Key="Field" TargetType="Border">
+   <Setter Property="Background" Value="{DynamicResource Background}"/>
+   <Setter Property="CornerRadius" Value="7"/>
+   <Setter Property="BorderBrush" Value="{DynamicResource Border}"/>
+   <Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="Padding" Value="9,0"/>
+   <Setter Property="Height" Value="38"/>
+   <Setter Property="Margin" Value="0,5,0,13"/>
+   <Style.Triggers>
+    <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter Property="BorderBrush" Value="{DynamicResource Accent}"/></Trigger>
+   </Style.Triggers>
+  </Style>
+ </Window.Resources>
+ <Grid x:Name="ChromeRoot" Background="{DynamicResource Surface}">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <local:WindowCaption x:Name="TitleBar"/>
+  <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+  <StackPanel x:Name="Sheet" Background="{DynamicResource Surface}">
+   <StackPanel Margin="24,20,24,17">
+    <DockPanel Margin="0,0,0,16">
+     <Border Width="36" Height="36" CornerRadius="9" Background="{DynamicResource Tint}" Margin="0,0,12,0">
+      <Path Data="M0,6 H18 M0,2 H18 V18 H0 Z M5,0 V4 M13,0 V4 M5,12 L8,15 L13,10"
+       Stroke="{DynamicResource Accent}" StrokeThickness="1.7" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+     </Border>
+     <TextBlock x:Name="Heading" Text="{DynamicResource Sync.Subscribe}" TextWrapping="Wrap" FontSize="22" FontWeight="SemiBold" VerticalAlignment="Center"/>
+    </DockPanel>
+    <TextBlock Text="{DynamicResource Subscribe.Type}" FontWeight="SemiBold" Margin="0,0,0,6"/>
+    <Border Background="{DynamicResource Background}" Padding="3" CornerRadius="9" Margin="0,0,0,10">
+     <UniformGrid x:Name="Providers" Columns="4" Rows="1" KeyboardNavigation.TabNavigation="Once">
+      <RadioButton x:Name="Google" Style="{StaticResource Segment}" Tag="Google" Content="{DynamicResource Subscribe.ShortGoogle}"
+        ToolTip="{DynamicResource Subscribe.Google}" AutomationProperties.Name="{DynamicResource Subscribe.Google}"/>
+      <RadioButton x:Name="Apple" Style="{StaticResource Segment}" Tag="Apple" Content="{DynamicResource Subscribe.ShortApple}"
+        ToolTip="{DynamicResource Subscribe.Apple}" AutomationProperties.Name="{DynamicResource Subscribe.Apple}"/>
+      <RadioButton x:Name="Outlook" Style="{StaticResource Segment}" Tag="Outlook" Content="{DynamicResource Subscribe.ShortOutlook}"
+        ToolTip="{DynamicResource Subscribe.Outlook}" AutomationProperties.Name="{DynamicResource Subscribe.Outlook}"/>
+      <RadioButton x:Name="Other" Style="{StaticResource Segment}" Tag="Other" Content="{DynamicResource Subscribe.ShortOther}"
+        ToolTip="{DynamicResource Subscribe.ShortOther}" AutomationProperties.Name="{DynamicResource Subscribe.ShortOther}"/>
+     </UniformGrid>
+    </Border>
+    <StackPanel Orientation="Horizontal">
+     <TextBlock Text="{DynamicResource Subscribe.Link}" FontWeight="SemiBold" VerticalAlignment="Center"/>
+     <Button x:Name="Help" Style="{StaticResource Info}" AutomationProperties.Name="{DynamicResource Subscribe.Where}"/>
+    </StackPanel>
+    <Border Style="{StaticResource Field}">
+     <DockPanel>
+      <Path Data="M1,7 H13 V17 H1 Z M3,7 V4 A4,4 0 0 1 11,4 V7 M7,11 V13" Stroke="{DynamicResource Muted}"
+       StrokeLineJoin="Round" StrokeThickness="1.5" StrokeEndLineCap="Round" Margin="2,0,9,0" VerticalAlignment="Center"/>
+      <Grid>
+       <PasswordBox x:Name="Link" MinHeight="0" VerticalContentAlignment="Center" Padding="0" PasswordChanged="LinkChanged"
+         Background="Transparent" BorderThickness="0" Foreground="{DynamicResource Text}" CaretBrush="{DynamicResource Accent}"
+         AutomationProperties.Name="{DynamicResource Subscribe.Link}"/>
+       <TextBlock x:Name="KeepLink" Margin="3,0,0,0" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+         IsHitTestVisible="False" Foreground="{DynamicResource Muted}"/>
+      </Grid>
+     </DockPanel>
+    </Border>
+    <TextBlock Text="{DynamicResource Sync.Name}" FontWeight="SemiBold"/>
+    <Border Style="{StaticResource Field}">
+     <TextBox x:Name="DisplayName" MinHeight="0" MaxLength="80" VerticalContentAlignment="Center" Padding="0" Background="Transparent"
+       BorderThickness="0" Foreground="{DynamicResource Text}" CaretBrush="{DynamicResource Accent}"
+       TextChanged="NameChanged" AutomationProperties.Name="{DynamicResource Sync.Name}"/>
+    </Border>
+    <TextBlock Text="{DynamicResource Subscribe.Color}" FontWeight="SemiBold"/>
+    <DockPanel Margin="0,3,0,8">
+     <Button DockPanel.Dock="Right" Click="ResetColor" Content="{DynamicResource Shell.Reset}"
+       Padding="8,3" VerticalAlignment="Center" Foreground="{DynamicResource Accent}"/>
+     <local:ColorPicker x:Name="Swatches" HorizontalAlignment="Left"/>
+    </DockPanel>
+    <Border CornerRadius="7" Padding="11,10" Background="{DynamicResource Background}">
+     <Grid>
+      <Grid.ColumnDefinitions>
+       <ColumnDefinition Width="Auto"/>
+       <ColumnDefinition Width="Auto"/>
+       <ColumnDefinition Width="1.15*"/>
+       <ColumnDefinition Width="*"/>
+      </Grid.ColumnDefinitions>
+      <Border x:Name="Stripe" Width="4" Height="22" CornerRadius="2" Background="{DynamicResource Accent}" Margin="0,0,10,0"/>
+      <TextBlock Text="09:30" FontWeight="SemiBold" VerticalAlignment="Center" Grid.Column="1" Margin="0,0,11,0"/>
+      <TextBlock Grid.Column="2" Text="{DynamicResource Card.Sample.Design}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+      <TextBlock Grid.Column="3" x:Name="Caption" HorizontalAlignment="Right" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+     </Grid>
+    </Border>
+    <TextBlock x:Name="Status" Foreground="{DynamicResource Accent}" TextWrapping="Wrap"
+       AutomationProperties.LiveSetting="Polite" MinHeight="19" Margin="0,8,0,8"/>
+   </StackPanel>
+  </StackPanel>
+ </ScrollViewer>
+ <Border Grid.Row="2" x:Name="DialogActions" Style="{StaticResource DialogFooter}">
+    <WrapPanel HorizontalAlignment="Right">
+     <Button x:Name="Test" Content="{DynamicResource Subscribe.Test}" Click="TestLink" Foreground="{DynamicResource Accent}"
+       Background="{DynamicResource Tint}" FontWeight="SemiBold" Padding="13,7" Margin="0,0,8,0"/>
+
+      <Button Content="{DynamicResource Import.Cancel}" IsCancel="True" Margin="0,0,8,0"/>
+      <Button x:Name="Submit" Content="{DynamicResource Sync.Preview}" Style="{StaticResource Primary}" Click="Connect" IsDefault="True"/>
+    </WrapPanel>
+ </Border>
+ </Grid>
+</Window>

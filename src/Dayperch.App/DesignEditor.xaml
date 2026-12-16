@@ -1,0 +1,74 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<UserControl x:Class="Dayperch.App.DesignEditor" x:ClassModifier="internal"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <StackPanel>
+   <StackPanel x:Name="Widgets">
+      <Grid Height="44">
+       <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+        <TextBlock Text="{DynamicResource Shell.Widget}" VerticalAlignment="Center"/><Button Style="{StaticResource Info}" AutomationProperties.Name="{DynamicResource Shell.WidgetAbout}" ToolTip="{DynamicResource Shell.WidgetHelp}"/>
+       </StackPanel>
+       <CheckBox x:Name="WidgetSwitch" HorizontalAlignment="Left" Margin="91,0,0,0" VerticalAlignment="Center" Click="Changed" AutomationProperties.Name="{DynamicResource Shell.Show}"/>
+       <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+        <TextBlock Text="{DynamicResource Shell.Compact}" VerticalAlignment="Center"/><Button Style="{StaticResource Info}" AutomationProperties.Name="{DynamicResource Shell.CompactAbout}" ToolTip="{DynamicResource Shell.CompactHelp}"/>
+        <CheckBox x:Name="Compact" VerticalAlignment="Center" Click="Changed" AutomationProperties.Name="{DynamicResource Shell.Compact}"/>
+       </StackPanel>
+      </Grid>
+   </StackPanel>
+   <StackPanel x:Name="Dimensions">
+      <Border Style="{StaticResource Divider}"/>
+      <TextBlock Style="{StaticResource Head}" Text="{DynamicResource Shell.Shape}" Margin="0,0,0,5"/>
+      <Grid Height="33">
+       <TextBlock Text="{DynamicResource Shell.Width}" VerticalAlignment="Center"/>
+       <Slider x:Name="CardW" Minimum="340" Maximum="560" TickFrequency="2" IsSnapToTickEnabled="True" ValueChanged="Changed" Margin="90,0,52,0" VerticalAlignment="Center" AutomationProperties.Name="{DynamicResource Shell.Width}"/>
+       <TextBlock x:Name="CardWValue" Style="{StaticResource Num}"/>
+      </Grid>
+      <Grid Height="33">
+       <TextBlock Text="{DynamicResource Shell.Height}" VerticalAlignment="Center"/>
+       <Slider x:Name="CardH" Minimum="420" Maximum="760" TickFrequency="2" IsSnapToTickEnabled="True" ValueChanged="Changed" Margin="90,0,52,0" VerticalAlignment="Center" AutomationProperties.Name="{DynamicResource Shell.Height}"/>
+       <TextBlock x:Name="CardHValue" Style="{StaticResource Num}"/>
+      </Grid>
+      <Grid Height="33">
+       <TextBlock Text="{DynamicResource Shell.Radius}" VerticalAlignment="Center"/>
+       <Slider x:Name="Roundness" Minimum="0" Maximum="28" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="Changed" Margin="90,0,52,0" VerticalAlignment="Center" AutomationProperties.Name="{DynamicResource Shell.Radius}"/>
+       <TextBlock x:Name="RoundnessValue" Style="{StaticResource Num}"/>
+      </Grid>
+   </StackPanel>
+   <StackPanel x:Name="Transparency">
+      <Grid Height="33">
+       <StackPanel Orientation="Horizontal">
+        <TextBlock Text="{DynamicResource Shell.Opacity}" VerticalAlignment="Center"/>
+        <Button Style="{StaticResource Info}" ToolTip="{DynamicResource Shell.OpacityHelp}" AutomationProperties.Name="{DynamicResource Shell.OpacityAbout}"/>
+       </StackPanel>
+       <Slider x:Name="Alpha" Minimum="20" Maximum="100" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="Changed" Margin="90,0,52,0" VerticalAlignment="Center" AutomationProperties.Name="{DynamicResource Shell.OpacityA11y}"/>
+       <TextBlock x:Name="AlphaValue" Style="{StaticResource Num}"/>
+      </Grid>
+   </StackPanel>
+   <StackPanel x:Name="Typography">
+      <Border Style="{StaticResource Divider}"/>
+      <TextBlock Style="{StaticResource Head}" Text="{DynamicResource Shell.Type}" Margin="0,0,0,11"/>
+      <UniformGrid Rows="1" Margin="0,0,0,6">
+       <StackPanel Margin="0,0,6,0">
+        <TextBlock Text="{DynamicResource Shell.Latin}" Margin="0,0,0,6"/>
+        <ComboBox x:Name="Latin" SelectionChanged="Changed" AutomationProperties.Name="{DynamicResource Shell.Latin}" MinHeight="34" FontSize="13"/>
+       </StackPanel>
+       <StackPanel Margin="6,0,0,0">
+        <TextBlock Text="{DynamicResource Shell.Cjk}" Margin="0,0,0,6"/>
+        <ComboBox x:Name="Cjk" SelectionChanged="Changed" AutomationProperties.Name="{DynamicResource Shell.Cjk}" MinHeight="34" FontSize="13"/>
+       </StackPanel>
+      </UniformGrid>
+      <Grid Height="33">
+       <TextBlock Text="{DynamicResource Shell.Size}" VerticalAlignment="Center"/>
+       <Slider x:Name="TypeSize" Minimum="12" Maximum="22" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="Changed" Margin="90,0,52,0" VerticalAlignment="Center" AutomationProperties.Name="{DynamicResource Shell.Size}"/>
+       <TextBlock x:Name="TypeSizeValue" Style="{StaticResource Num}"/>
+      </Grid>
+   </StackPanel>
+   <StackPanel x:Name="Spacing">
+      <Grid Height="33">
+       <TextBlock Text="{DynamicResource Shell.Gap}" VerticalAlignment="Center"/>
+       <Slider x:Name="Leading" Minimum="0" Maximum="16" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="Changed" Margin="90,0,52,0" VerticalAlignment="Center" AutomationProperties.Name="{DynamicResource Shell.Gap}"/>
+       <TextBlock x:Name="LeadingValue" Style="{StaticResource Num}"/>
+      </Grid>
+   </StackPanel>
+ </StackPanel>
+</UserControl>

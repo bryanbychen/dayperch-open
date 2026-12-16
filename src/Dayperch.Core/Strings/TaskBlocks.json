@@ -1,0 +1,28 @@
+{
+  "en": {
+    "TaskBlocks.Add": "Add another time block",
+    "TaskBlocks.Remove": "Remove this block",
+    "TaskBlocks.Count": "{0} time blocks for this task",
+    "TaskBlocks.Conflict": "That block overlaps another block for this task, or the maximum of 64 blocks has been reached.",
+    "TaskBlocks.Repeat": "Repeat task",
+    "TaskBlocks.None": "Does not repeat",
+    "TaskBlocks.Daily": "Daily after completion",
+    "TaskBlocks.Weekly": "Weekly after completion",
+    "TaskBlocks.RepeatHint": "Completing this task adds the next due date: one day or one week later. Work blocks and logged time are not copied.",
+    "TaskBlocks.StopBeforeConvert": "To turn this task into an event, first remove its work blocks and set it not to repeat.",
+    "TaskBlocks.MoreToday": "{0} +{1} block(s)"
+  },
+  "zh-CN": {
+    "TaskBlocks.Add": "再加一个时间块",
+    "TaskBlocks.Remove": "移除这个时间块",
+    "TaskBlocks.Count": "这条待办有 {0} 个时间块",
+    "TaskBlocks.Conflict": "此时间块与同一待办的其他时间块重叠，或已达 64 个时间块上限。",
+    "TaskBlocks.Repeat": "重复待办",
+    "TaskBlocks.None": "不重复",
+    "TaskBlocks.Daily": "完成后按日重复",
+    "TaskBlocks.Weekly": "完成后按周重复",
+    "TaskBlocks.RepeatHint": "完成后按原截止时间推后一日或一周，新待办不复制时间块和已记录用时。",
+    "TaskBlocks.StopBeforeConvert": "要将这条待办改为日程，请先移除时间块并将重复设为不重复。",
+    "TaskBlocks.MoreToday": "{0}，另有 {1} 段"
+  }
+}

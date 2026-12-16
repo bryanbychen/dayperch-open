@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Dayperch.App/Dayperch.App.csproj" />
+    <Project Path="src/Dayperch.Core/Dayperch.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Dayperch.Checks/Dayperch.Checks.csproj" />
+  </Folder>
+</Solution>

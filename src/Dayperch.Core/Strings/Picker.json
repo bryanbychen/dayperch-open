@@ -1,0 +1,58 @@
+{
+  "en": {
+    "Picker.Preview": "Color preview",
+    "Picker.Hue": "Hue",
+    "Picker.Saturation": "Saturation",
+    "Picker.Value": "Brightness",
+    "Picker.Apply": "Apply color"
+  },
+  "zh-CN": {
+    "Picker.Preview": "颜色预览",
+    "Picker.Hue": "色相",
+    "Picker.Saturation": "饱和度",
+    "Picker.Value": "明度",
+    "Picker.Apply": "应用颜色"
+  },
+  "ja-JP": {
+    "Picker.Preview": "色のプレビュー",
+    "Picker.Hue": "色相",
+    "Picker.Saturation": "彩度",
+    "Picker.Value": "明度",
+    "Picker.Apply": "色を適用"
+  },
+  "ko-KR": {
+    "Picker.Preview": "색상 미리보기",
+    "Picker.Hue": "색조",
+    "Picker.Saturation": "채도",
+    "Picker.Value": "밝기",
+    "Picker.Apply": "색상 적용"
+  },
+  "fr-FR": {
+    "Picker.Preview": "Aperçu de la couleur",
+    "Picker.Hue": "Teinte",
+    "Picker.Saturation": "Saturation",
+    "Picker.Value": "Luminosité",
+    "Picker.Apply": "Appliquer la couleur"
+  },
+  "de-DE": {
+    "Picker.Preview": "Farbvorschau",
+    "Picker.Hue": "Farbton",
+    "Picker.Saturation": "Sättigung",
+    "Picker.Value": "Helligkeit",
+    "Picker.Apply": "Farbe anwenden"
+  },
+  "it-IT": {
+    "Picker.Preview": "Anteprima colore",
+    "Picker.Hue": "Tonalità",
+    "Picker.Saturation": "Saturazione",
+    "Picker.Value": "Luminosità",
+    "Picker.Apply": "Applica colore"
+  },
+  "ru-RU": {
+    "Picker.Preview": "Предпросмотр цвета",
+    "Picker.Hue": "Цветовой тон",
+    "Picker.Saturation": "Насыщенность",
+    "Picker.Value": "Яркость",
+    "Picker.Apply": "Применить цвет"
+  }
+}

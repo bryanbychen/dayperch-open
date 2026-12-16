@@ -1,0 +1,30 @@
+{
+  "en": {
+    "Feedback.Open": "Feedback…",
+    "Feedback.Privacy": "This report stays on this computer. Copy it only if you want to share it. Logs, screenshots, daily data and credentials aren’t attached. Avoid including private details.",
+    "Feedback.Problem": "Problem",
+    "Feedback.Suggestion": "Suggestion",
+    "Feedback.Kind": "Type",
+    "Feedback.Details": "Details (optional)",
+    "Feedback.Preview": "Report preview",
+    "Feedback.Close": "Close",
+    "Feedback.Copy": "Copy report",
+    "Feedback.Copied": "Copied to the clipboard.",
+    "Feedback.CopyFailure": "Couldn't copy. Select the preview and press Ctrl+C.",
+    "Feedback.Report": "Dayperch • {0}\nVersion: {1}\nSystem: {2} ({3})"
+  },
+  "zh-CN": {
+    "Feedback.Open": "反馈…",
+    "Feedback.Privacy": "反馈只在本机生成。你可以自行复制和分享。不会附带日志、截图、日程或凭据。请勿填写隐私信息。",
+    "Feedback.Problem": "问题",
+    "Feedback.Suggestion": "建议",
+    "Feedback.Kind": "类型",
+    "Feedback.Details": "补充说明（选填）",
+    "Feedback.Preview": "报告预览",
+    "Feedback.Close": "关闭",
+    "Feedback.Copy": "复制报告",
+    "Feedback.Copied": "已复制到剪贴板。",
+    "Feedback.CopyFailure": "复制失败。可以选中预览文字并按 Ctrl+C。",
+    "Feedback.Report": "Dayperch • {0}\n版本：{1}\n系统：{2}（{3}）"
+  }
+}

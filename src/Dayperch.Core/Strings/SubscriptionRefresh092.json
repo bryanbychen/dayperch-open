@@ -1,0 +1,72 @@
+{
+  "en": {
+    "FeedSchedule.Title": "ICS subscription refresh",
+    "FeedSchedule.Daily": "Every day",
+    "FeedSchedule.Never": "Never automatically",
+    "FeedSchedule.Help": "While Dayperch runs, it checks for changes. The provider may publish them later. This setting does not affect Sync now.",
+    "FeedSchedule.Version": "Version"
+  },
+  "zh-CN": {
+    "FeedSchedule.Title": "ICS 订阅刷新",
+    "FeedSchedule.Daily": "每天",
+    "FeedSchedule.Never": "永不主动更新",
+    "FeedSchedule.Help": "Dayperch 运行时会检查订阅。上游可能延迟发布变更，因此并非实时。此设置不影响「立即同步」。",
+    "FeedSchedule.Version": "版本"
+  },
+  "ja-JP": {
+    "FeedSchedule.Title": "ICS 購読の更新",
+    "FeedSchedule.Daily": "毎日",
+    "FeedSchedule.Never": "自動更新しない",
+    "FeedSchedule.Help": "Dayperch の起動中に変更を確認します。提供元の反映が遅れる場合があります。「今すぐ同期」には影響しません。",
+    "FeedSchedule.Version": "バージョン"
+  },
+  "ko-KR": {
+    "FeedSchedule.Title": "ICS 구독 새로 고침",
+    "FeedSchedule.Daily": "매일",
+    "FeedSchedule.Never": "자동으로 새로 고치지 않음",
+    "FeedSchedule.Help": "Dayperch 실행 중 변경 사항을 확인합니다. 제공업체의 반영이 늦을 수 있습니다. 지금 동기화에는 영향을 주지 않습니다.",
+    "FeedSchedule.Version": "버전"
+  },
+  "fr-FR": {
+    "FeedSchedule.Title": "Actualisation des abonnements ICS",
+    "FeedSchedule.Daily": "Tous les jours",
+    "FeedSchedule.Never": "Jamais automatiquement",
+    "FeedSchedule.Help": "Dayperch vérifie les changements pendant son exécution. Le fournisseur peut les publier plus tard. La synchronisation manuelle reste disponible.",
+    "FeedSchedule.Version": "Version"
+  },
+  "de-DE": {
+    "FeedSchedule.Title": "ICS-Abos aktualisieren",
+    "FeedSchedule.Daily": "Täglich",
+    "FeedSchedule.Never": "Nie automatisch",
+    "FeedSchedule.Help": "Dayperch prüft Änderungen, solange es läuft. Der Anbieter kann sie später veröffentlichen. Die manuelle Synchronisierung bleibt verfügbar.",
+    "FeedSchedule.Version": "Version"
+  },
+  "it-IT": {
+    "FeedSchedule.Title": "Aggiornamento delle iscrizioni ICS",
+    "FeedSchedule.Daily": "Ogni giorno",
+    "FeedSchedule.Never": "Mai automaticamente",
+    "FeedSchedule.Help": "Dayperch verifica le modifiche mentre è in esecuzione. Il fornitore può pubblicarle più tardi. La sincronizzazione manuale resta disponibile.",
+    "FeedSchedule.Version": "Versione"
+  },
+  "ru-RU": {
+    "FeedSchedule.Title": "Обновление подписок ICS",
+    "FeedSchedule.Daily": "Ежедневно",
+    "FeedSchedule.Never": "Никогда автоматически",
+    "FeedSchedule.Help": "Dayperch проверяет изменения во время работы. Поставщик может опубликовать их позже. Ручная синхронизация остаётся доступной.",
+    "FeedSchedule.Version": "Версия"
+  },
+  "es-ES": {
+    "FeedSchedule.Title": "Actualización de suscripciones ICS",
+    "FeedSchedule.Daily": "Cada día",
+    "FeedSchedule.Never": "Nunca automáticamente",
+    "FeedSchedule.Help": "Dayperch comprueba los cambios mientras está en ejecución. El proveedor puede publicarlos más tarde. La sincronización manual sigue disponible.",
+    "FeedSchedule.Version": "Versión"
+  },
+  "pt-BR": {
+    "FeedSchedule.Title": "Atualização de assinaturas ICS",
+    "FeedSchedule.Daily": "Todos os dias",
+    "FeedSchedule.Never": "Nunca automaticamente",
+    "FeedSchedule.Help": "O Dayperch verifica alterações enquanto está em execução. O provedor pode publicá-las mais tarde. A sincronização manual continua disponível.",
+    "FeedSchedule.Version": "Versão"
+  }
+}

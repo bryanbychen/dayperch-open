@@ -1,0 +1,159 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<Window x:Class="Dayperch.App.WelcomeWindow" x:ClassModifier="internal"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:Dayperch.App"
+ Title="{DynamicResource Intro.WindowTitle}" Width="480" Height="430" WindowStartupLocation="CenterOwner"
+ ResizeMode="NoResize" ShowInTaskbar="False" UseLayoutRounding="True"
+ FontFamily="{DynamicResource UiFamily}" FontSize="14"
+ Foreground="{DynamicResource Text}" Background="{DynamicResource Surface}">
+ <Grid x:Name="Sheet" Background="{DynamicResource Surface}">
+  <Grid.RowDefinitions>
+   <RowDefinition Height="Auto"/>
+   <RowDefinition Height="*"/>
+  </Grid.RowDefinitions>
+  <local:WindowCaption x:Name="WelcomeCaption"/>
+  <Grid Grid.Row="1" Margin="20,8,20,15">
+   <Grid.RowDefinitions>
+    <RowDefinition Height="Auto"/>
+    <RowDefinition Height="*"/>
+    <RowDefinition Height="Auto"/>
+    <RowDefinition Height="Auto"/>
+   </Grid.RowDefinitions>
+
+   <WrapPanel Margin="0,0,0,10">
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,10,2">
+     <TextBlock Text="{DynamicResource Intro.Guide}" FontWeight="SemiBold"/>
+     <StackPanel x:Name="Progress" Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0,8,0">
+      <Border Width="22" Height="4" CornerRadius="2" Background="{DynamicResource Accent}"/>
+      <Border Width="22" Height="4" CornerRadius="2" Background="{DynamicResource Accent}" Margin="4,0"/>
+      <Border Width="22" Height="4" CornerRadius="2" Background="{DynamicResource Accent}"/>
+     </StackPanel>
+     <TextBlock x:Name="StepNumber" Foreground="{DynamicResource Muted}" FontSize="13" VerticalAlignment="Center"/>
+    </StackPanel>
+    <WrapPanel HorizontalAlignment="Right">
+     <ComboBox x:Name="LanguagePicker" Width="110" MinHeight="31" VerticalAlignment="Center"
+               AutomationProperties.Name="{DynamicResource Intro.Language}"/>
+     <Button x:Name="SkipButton" Content="{DynamicResource Intro.Skip}" Click="Skip" Margin="5,0,0,0"
+             Foreground="{DynamicResource Muted}"/>
+    </WrapPanel>
+   </WrapPanel>
+
+   <Border Grid.Row="1" CornerRadius="15" Background="{DynamicResource Tint}" IsHitTestVisible="False">
+    <Viewbox Stretch="Uniform" Margin="6">
+     <Canvas Width="380" Height="140">
+      <Ellipse Width="208" Height="96" Canvas.Left="86" Canvas.Top="22" Fill="{DynamicResource Accent}" Opacity=".065"/>
+      <Path Data="M23,93 C81,137 299,3 357,47 M23,48 C76,2 299,138 357,92"
+            Stroke="{DynamicResource Accent}" StrokeThickness="1.2" Opacity=".17"/>
+      <Path Data="M76,24 Q77,33 86,34 Q77,35 76,44 Q75,35 66,34 Q75,33 76,24 Z
+                  M304,85 Q305,93 313,94 Q305,95 304,103 Q303,95 295,94 Q303,93 304,85 Z"
+            Fill="{DynamicResource Accent}" Opacity=".7"/>
+      <Ellipse Width="7" Height="7" Canvas.Left="92" Canvas.Top="96" Fill="{DynamicResource Accent}" Opacity=".48"/>
+      <Ellipse Width="6" Height="6" Canvas.Left="297" Canvas.Top="31" Fill="{DynamicResource Accent}" Opacity=".48"/>
+
+      <Grid x:Name="Illustrations" Width="380" Height="140">
+       <!-- Calendar and checked task -->
+       <Canvas>
+        <Border Canvas.Left="126" Canvas.Top="24" Width="114" Height="96" Background="{DynamicResource Surface}"
+                CornerRadius="13" BorderBrush="{DynamicResource Accent}" BorderThickness="2"/>
+        <Path Data="M127,51 L127,37 Q127,25 139,25 H227 Q239,25 239,37 V51 Z"
+              Fill="{DynamicResource Accent}"/>
+        <Path Data="M151,18 V33 M215,18 V33" Stroke="{DynamicResource Accent}" StrokeThickness="6"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Path Data="M151,29 V34 M215,29 V34" Stroke="{DynamicResource OnAccent}" StrokeThickness="3.5"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Path Data="M146,69 H155 M169,69 H178 M192,69 H201 M215,69 H222 M146,85 H155 M192,85 H201
+                    M146,101 H155 M169,101 H178 M192,101 H201"
+              Stroke="{DynamicResource Muted}" StrokeThickness="6" StrokeStartLineCap="Round"
+              StrokeEndLineCap="Round" Opacity=".36"/>
+        <Ellipse Canvas.Left="165" Canvas.Top="76" Width="17" Height="17" Fill="{DynamicResource Accent}"/>
+        <Ellipse Canvas.Left="207" Canvas.Top="73" Width="53" Height="53" Fill="{DynamicResource Accent}"
+                 Stroke="{DynamicResource Tint}" StrokeThickness="4"/>
+        <Path Data="M222,99 L230,107 L245,91" Stroke="{DynamicResource OnAccent}" StrokeThickness="4"
+              StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+       </Canvas>
+       <!-- Typography, spacing and the six color families -->
+       <Canvas Visibility="Collapsed">
+        <Border Canvas.Left="116" Canvas.Top="19" Width="134" Height="91" CornerRadius="13"
+                Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Accent}" BorderThickness="2"/>
+        <TextBlock Canvas.Left="132" Canvas.Top="32" Text="Aa" FontFamily="Segoe UI" FontSize="33"
+                   FontWeight="SemiBold" Foreground="{DynamicResource Accent}"/>
+        <Path Data="M190,46 H232 M190,62 H232" Stroke="{DynamicResource Border}" StrokeThickness="5"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Path Data="M190,46 H219 M190,62 H201" Stroke="{DynamicResource Accent}" StrokeThickness="5"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Ellipse Width="11" Height="11" Canvas.Left="214" Canvas.Top="40.5" Fill="{DynamicResource Accent}"/>
+        <Ellipse Width="11" Height="11" Canvas.Left="196" Canvas.Top="56.5" Fill="{DynamicResource Accent}"/>
+        <Border Canvas.Left="138" Canvas.Top="84" CornerRadius="18" Background="{DynamicResource Surface}"
+                BorderThickness="3" BorderBrush="{DynamicResource Tint}" Padding="8,6">
+         <UniformGrid Columns="6">
+          <Ellipse Margin="3" Width="13" Height="13" Fill="#168878"/>
+          <Ellipse Margin="3" Width="13" Height="13" Fill="#4587E2"/>
+          <Ellipse Margin="3" Width="13" Height="13" Fill="#9062CF"/>
+          <Ellipse Margin="3" Width="13" Height="13" Fill="#E77E39"/>
+          <Ellipse Margin="3" Width="13" Height="13" Fill="#DA5284"/>
+          <Ellipse Margin="3" Width="13" Height="13" Fill="#646972"/>
+         </UniformGrid>
+        </Border>
+       </Canvas>
+       <!-- Desktop, movable widget and notification area -->
+       <Canvas Visibility="Collapsed">
+        <Path Data="M178,98 H202 L206,116 H174 Z" Fill="{DynamicResource Accent}"/>
+        <Path Data="M164,118 H216" Stroke="{DynamicResource Accent}" StrokeThickness="4"
+              StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Border Canvas.Left="114" Canvas.Top="21" Width="152" Height="83" CornerRadius="9"
+                Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Accent}" BorderThickness="3"/>
+        <Path Data="M119,79 L151,49 L176,73 L193,59 L216,81 H119 Z" Fill="{DynamicResource Tint}"/>
+        <Ellipse Width="12" Height="12" Canvas.Left="169" Canvas.Top="38" Fill="{DynamicResource Horizon}"/>
+        <Path Data="M118,86 H262" Stroke="{DynamicResource Border}" StrokeThickness="1.5"/>
+        <Path Data="M227,96 L230,93 L233,96 M239,94 H244 M250,94 H255" Stroke="{DynamicResource Muted}"
+              StrokeThickness="2" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Border Canvas.Left="207" Canvas.Top="30" Width="49" Height="49" Background="{DynamicResource Accent}" CornerRadius="5"/>
+        <Path Data="M216,41 H236 M216,54 H246 M216,64 H232" Stroke="{DynamicResource OnAccent}"
+              StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+        <Path Data="M194,47 L222,64 L209,68 L204,80 Z" Stroke="{DynamicResource Surface}" StrokeThickness="2"
+              Fill="{DynamicResource Text}" StrokeLineJoin="Round"/>
+       </Canvas>
+      </Grid>
+     </Canvas>
+    </Viewbox>
+   </Border>
+
+   <ScrollViewer x:Name="StepScroll" Grid.Row="2" MaxHeight="126" VerticalScrollBarVisibility="Auto"
+                 HorizontalScrollBarVisibility="Disabled" Margin="0,8,0,10">
+   <StackPanel>
+    <TextBlock x:Name="Heading" FontWeight="SemiBold" FontSize="21" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+    <TextBlock x:Name="Description" Foreground="{DynamicResource Muted}" TextWrapping="Wrap"
+               Margin="0,5,0,0" LineHeight="23"/>
+   </StackPanel>
+   </ScrollViewer>
+   <Border Grid.Row="3" x:Name="DialogActions" Style="{StaticResource DialogFooter}" Padding="0,8,0,0">
+   <StackPanel>
+    <CheckBox x:Name="Dismiss" AutomationProperties.Name="{DynamicResource Intro.Dismiss}" IsChecked="True" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="0,0,0,6">
+     <TextBlock Text="{DynamicResource Intro.Dismiss}" TextWrapping="Wrap"/>
+     <CheckBox.Template>
+      <ControlTemplate TargetType="CheckBox">
+       <DockPanel Background="Transparent">
+        <Border DockPanel.Dock="Left" x:Name="Box" Width="18" Height="18" CornerRadius="4" BorderThickness="1" BorderBrush="{DynamicResource Accent}" Margin="0,0,8,0">
+         <Path x:Name="Tick" Visibility="Hidden" Stroke="{DynamicResource OnAccent}" StrokeThickness="1.6" Data="M1,5 L5,9 L12,1"
+           VerticalAlignment="Center" HorizontalAlignment="Center" StrokeLineJoin="Round"/>
+        </Border>
+        <ContentPresenter VerticalAlignment="Center"/>
+       </DockPanel>
+       <ControlTemplate.Triggers>
+        <Trigger Property="IsChecked" Value="True">
+         <Setter TargetName="Box" Property="Background" Value="{DynamicResource Accent}"/>
+         <Setter TargetName="Tick" Property="Visibility" Value="Visible"/>
+        </Trigger>
+       </ControlTemplate.Triggers>
+      </ControlTemplate>
+     </CheckBox.Template>
+    </CheckBox>
+    <WrapPanel HorizontalAlignment="Right">
+     <Button x:Name="BackButton" Content="{DynamicResource Intro.Back}" Click="Back" Margin="0,0,8,0"/>
+     <Button x:Name="NextButton" IsDefault="True" Style="{StaticResource Primary}" MinWidth="88" Click="Next"/>
+    </WrapPanel>
+   </StackPanel>
+   </Border>
+  </Grid>
+ </Grid>
+</Window>

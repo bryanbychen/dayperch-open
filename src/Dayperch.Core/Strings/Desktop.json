@@ -1,0 +1,14 @@
+{
+  "en": {
+    "Desktop.QuickAdd": "Quick add",
+    "Desktop.Shortcut": "Enable shortcut Ctrl+Alt+D",
+    "Desktop.Collision": "Ctrl+Alt+D is unavailable. Quick add is still available from the tray.",
+    "Desktop.NotSaved": "Could not save the shortcut preference."
+  },
+  "zh-CN": {
+    "Desktop.QuickAdd": "快速添加",
+    "Desktop.Shortcut": "启用快捷键 Ctrl+Alt+D",
+    "Desktop.Collision": "Ctrl+Alt+D 无法注册，仍可从托盘快速添加。",
+    "Desktop.NotSaved": "无法保存快捷键选项。"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "en": {
+    "CalendarSkin.EventColor": "Event color",
+    "CalendarSkin.ColorScope": "This color is only for this event on this PC. Choose the default swatch to use the category color."
+  },
+  "zh-CN": {
+    "CalendarSkin.EventColor": "日程颜色",
+    "CalendarSkin.ColorScope": "此颜色只用于这台电脑上的这条日程。选默认色即可跟随分类。"
+  },
+  "ja-JP": {
+    "CalendarSkin.EventColor": "予定の色",
+    "CalendarSkin.ColorScope": "色はこの PC 上の予定にのみ使われます。既定の色を選ぶとカテゴリの色に従います。"
+  },
+  "ko-KR": {
+    "CalendarSkin.EventColor": "일정 색상",
+    "CalendarSkin.ColorScope": "이 색상은 이 PC의 일정에만 적용됩니다. 기본색을 선택하면 분류 색상을 따릅니다."
+  },
+  "fr-FR": {
+    "CalendarSkin.EventColor": "Couleur de l’événement",
+    "CalendarSkin.ColorScope": "Cette couleur est propre à cet événement sur ce PC. La pastille par défaut suit la couleur de sa catégorie."
+  },
+  "de-DE": {
+    "CalendarSkin.EventColor": "Terminfarbe",
+    "CalendarSkin.ColorScope": "Die Farbe gilt nur für diesen Termin auf diesem PC. Die Standardfarbe übernimmt die Farbe der Kategorie."
+  },
+  "it-IT": {
+    "CalendarSkin.EventColor": "Colore dell’evento",
+    "CalendarSkin.ColorScope": "Il colore si applica solo a questo evento sul PC. Il campione predefinito segue il colore della categoria."
+  },
+  "ru-RU": {
+    "CalendarSkin.EventColor": "Цвет события",
+    "CalendarSkin.ColorScope": "Цвет действует только для этого события на данном компьютере. Цвет по умолчанию берётся из категории."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "en": {
+    "LocalClock.Order": "The end must come after the start.",
+    "LocalClock.Skipped": "This time doesn’t exist in the Windows time zone because the clock moves forward. Pick another time.",
+    "LocalClock.Repeated": "This time occurs twice in the Windows time zone because the clock moves back. Pick an unambiguous time.",
+    "LocalClock.OffsetChange": "This time block crosses a change in the Windows time offset. Split it into blocks on either side.",
+    "LocalClock.AdjustHint": "Alt+Up/Down moves by 15 minutes; Alt+Shift+Up/Down adjusts the end. Escape cancels a drag; Ctrl+Z undoes the last saved time change.",
+    "LocalClock.Rejected": "Time not changed: {0}"
+  },
+  "zh-CN": {
+    "LocalClock.Order": "结束时间必须晚于开始时间。",
+    "LocalClock.Skipped": "此时间在 Windows 当前时区因时钟拨快而不存在，请另选时间。",
+    "LocalClock.Repeated": "此时间在 Windows 当前时区因时钟拨慢而出现两次，请选不含歧义的时间。",
+    "LocalClock.OffsetChange": "此时间段跨越了 Windows 时区偏移变化，请拆成变化前后的两段。",
+    "LocalClock.AdjustHint": "Alt+上／下键移动 15 分钟；Alt+Shift+上／下键调整结束时间。Esc 取消拖动；Ctrl+Z 撤销上次已保存的时间调整。",
+    "LocalClock.Rejected": "未更改时间：{0}"
+  }
+}

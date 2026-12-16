@@ -1,0 +1,28 @@
+{
+  "en": {
+    "TaskInbox.Title": "Unscheduled task inbox", "TaskInbox.WorkAt": "Work at {0}", "TaskInbox.DueOnly": "Due {0}",
+    "TaskInbox.Count": "Task inbox · {0} unscheduled",
+    "TaskInbox.Hint": "Drag a task onto a time in the grid, or select it and press Enter. Its due date stays the same.",
+    "TaskInbox.Empty": "No unscheduled tasks in this view.",
+    "TaskInbox.Schedule": "Schedule task",
+    "TaskInbox.Row": "{0} · due {1}",
+    "TaskInbox.Saved": "Task time saved. The due date didn’t change.",
+    "TaskInbox.Removed": "Time block removed. The task and due date remain.",
+    "TaskInbox.SaveFailed": "The task changed elsewhere or the time block could not be saved.",
+    "TaskSchedule.Completed": "Completed task",
+    "TaskSchedule.Incomplete": "Open task"
+  },
+  "zh-CN": {
+    "TaskInbox.Title": "未安排待办收件箱", "TaskInbox.WorkAt": "{0} 安排", "TaskInbox.DueOnly": "截止 {0}",
+    "TaskInbox.Count": "待办收件箱 · {0} 条未安排",
+    "TaskInbox.Hint": "把待办拖到时间网格，或选中后按 Enter。截止时间不变。",
+    "TaskInbox.Empty": "此视图没有未安排的待办。",
+    "TaskInbox.Schedule": "安排待办",
+    "TaskInbox.Row": "{0} · 截止 {1}",
+    "TaskInbox.Saved": "已保存待办安排，截止时间不变。",
+    "TaskInbox.Removed": "已移除时间块，待办和截止时间保留。",
+    "TaskInbox.SaveFailed": "待办可能在别处被编辑，或此时间块保存失败。",
+    "TaskSchedule.Completed": "已完成待办",
+    "TaskSchedule.Incomplete": "未完成待办"
+  }
+}

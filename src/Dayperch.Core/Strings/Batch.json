@@ -1,0 +1,26 @@
+{
+  "en": {
+    "Batch.Now": "Sync now",
+    "Batch.Retry": "Retry failed",
+    "Batch.Hint": "Check all subscriptions and tracked files, including hidden calendars. Local edits stay on this PC.",
+    "Batch.Empty": "Subscribe to a calendar or track a local .ics file to enable sync.",
+    "Batch.RetryHint": "Check only calendars that failed during the last sync.",
+    "Batch.Progress": "Syncing  {0} / {1}",
+    "Batch.Summary": "{0} updated · {1} unchanged · {2} failed",
+    "Batch.SummaryStopped": "{0} updated · {1} unchanged · {2} failed · {3} stopped",
+    "Batch.FileFailed": "Could not read or save the tracked file.",
+    "Batch.FailedSource": "{0} · {1}"
+  },
+  "zh-CN": {
+    "Batch.Now": "立即同步",
+    "Batch.Retry": "重试失败项",
+    "Batch.Hint": "检查所有订阅和跟踪文件，包括已隐藏的日历。本地修改不会上传。",
+    "Batch.Empty": "订阅日历或跟踪本地 .ics 文件后即可同步。",
+    "Batch.RetryHint": "只检查上次同步失败的日历。",
+    "Batch.Progress": "正在同步  {0} / {1}",
+    "Batch.Summary": "更新 {0} · 未变化 {1} · 失败 {2}",
+    "Batch.SummaryStopped": "更新 {0} · 未变化 {1} · 失败 {2} · 已停止 {3}",
+    "Batch.FileFailed": "无法读取或保存跟踪文件。",
+    "Batch.FailedSource": "{0} · {1}"
+  }
+}

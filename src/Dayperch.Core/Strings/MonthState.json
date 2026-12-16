@@ -1,0 +1,58 @@
+{
+  "en": {
+    "MonthState.Empty": "Nothing scheduled this month.",
+    "MonthState.Filtered": "No events match the current filters.",
+    "MonthState.Reset": "Reset calendar and category filters",
+    "MonthState.SourceWarning": "Some calendar sources couldn’t be read or refreshed. The month may be incomplete.",
+    "MonthState.Sources": "Open calendar settings"
+  },
+  "zh-CN": {
+    "MonthState.Empty": "本月没有已安排的事项。",
+    "MonthState.Filtered": "当前筛选条件下没有匹配的事项。",
+    "MonthState.Reset": "清除日历和分类筛选",
+    "MonthState.SourceWarning": "部分日历来源无法读取或刷新，本月内容可能不完整。",
+    "MonthState.Sources": "打开日历设置"
+  },
+  "ja-JP": {
+    "MonthState.Empty": "今月の予定はありません。",
+    "MonthState.Filtered": "現在の絞り込み条件に一致する予定がありません。",
+    "MonthState.Reset": "カレンダーとカテゴリの絞り込みを解除",
+    "MonthState.SourceWarning": "一部のカレンダーを読み込めないか、更新できませんでした。今月の予定が一部表示されていない可能性があります。",
+    "MonthState.Sources": "カレンダー設定を開く"
+  },
+  "ko-KR": {
+    "MonthState.Empty": "이번 달에 예정된 일정이 없습니다.",
+    "MonthState.Filtered": "현재 필터에 맞는 일정이 없습니다.",
+    "MonthState.Reset": "캘린더 및 카테고리 필터 해제",
+    "MonthState.SourceWarning": "일부 캘린더를 읽거나 새로 고치지 못했습니다. 이번 달 일정 중 일부가 표시되지 않을 수 있습니다.",
+    "MonthState.Sources": "캘린더 설정 열기"
+  },
+  "fr-FR": {
+    "MonthState.Empty": "Rien n’est prévu ce mois-ci.",
+    "MonthState.Filtered": "Aucun événement ne correspond aux filtres actuels.",
+    "MonthState.Reset": "Effacer les filtres de calendrier et de catégorie",
+    "MonthState.SourceWarning": "Certaines sources n’ont pas pu être lues ou actualisées. La vue du mois peut être incomplète.",
+    "MonthState.Sources": "Ouvrir les paramètres des calendriers"
+  },
+  "de-DE": {
+    "MonthState.Empty": "Für diesen Monat ist nichts geplant.",
+    "MonthState.Filtered": "Keine Termine entsprechen den aktuellen Filtern.",
+    "MonthState.Reset": "Kalender- und Kategoriefilter zurücksetzen",
+    "MonthState.SourceWarning": "Einige Kalenderquellen konnten nicht gelesen oder aktualisiert werden. Die Monatsansicht ist möglicherweise unvollständig.",
+    "MonthState.Sources": "Kalendereinstellungen öffnen"
+  },
+  "it-IT": {
+    "MonthState.Empty": "Non ci sono impegni per questo mese.",
+    "MonthState.Filtered": "Nessun evento corrisponde ai filtri attuali.",
+    "MonthState.Reset": "Azzera i filtri per calendario e categoria",
+    "MonthState.SourceWarning": "Impossibile leggere o aggiornare alcune fonti. La vista del mese potrebbe essere incompleta.",
+    "MonthState.Sources": "Apri le impostazioni dei calendari"
+  },
+  "ru-RU": {
+    "MonthState.Empty": "На этот месяц ничего не запланировано.",
+    "MonthState.Filtered": "Нет событий, соответствующих текущим фильтрам.",
+    "MonthState.Reset": "Сбросить фильтры календарей и категорий",
+    "MonthState.SourceWarning": "Не удалось прочитать или обновить некоторые календари. Данные за месяц могут быть неполными.",
+    "MonthState.Sources": "Открыть настройки календарей"
+  }
+}

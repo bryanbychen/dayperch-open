@@ -1,0 +1,30 @@
+{
+  "en": {
+    "Google.Label.NotChecked": "Label access has not been checked in this app session. Sync the dedicated test calendar to refresh it.",
+    "Google.Label.Authorization": "Label metadata could not be verified with the current authorization. If ordinary sync also asks you to reconnect, use the same dedicated account.",
+    "Google.Label.MetadataDenied": "Google did not provide readable label metadata for this test calendar. No label changes are sent.",
+    "Google.Label.MetadataUnavailable": "The label metadata check could not finish. Ordinary event sync does not require this information.",
+    "Google.Label.MetadataInvalid": "The app could not validate the calendar's label information. No label changes are sent.",
+    "Google.Label.RoleDenied": "Google did not let Dayperch read the calendar's access role. The app won't guess permission to change labels.",
+    "Google.Label.RoleUnavailable": "The app could not determine the calendar's access role. Label editing is disabled for now.",
+    "Google.Label.ReadOnly": "The reported calendar role cannot assign labels. This does not affect ordinary event sync.",
+    "Google.Label.ExistingOnly": "You can use existing labels. Only a verified calendar owner can create new ones.",
+    "Google.Label.NoStrongValidator": "Existing labels can be used. New labels are disabled because Google did not provide a usable calendar revision for safe updates.",
+    "Google.Label.AtCapacity": "The calendar has reached Google's label limit. Use an existing label; Dayperch will not replace existing labels.",
+    "Google.Label.LegacyUnavailable": "The older color palette did not load; this does not affect verified labels."
+  },
+  "zh-CN": {
+    "Google.Label.NotChecked": "本次打开后还没检查标签能力。可同步专用测试日历进行检查。",
+    "Google.Label.Authorization": "现有授权未能验证标签资料。如果普通同步也要求重连，请用原来的专用测试账号。",
+    "Google.Label.MetadataDenied": "Google 未提供可读取的标签资料；不会发送标签改动。",
+    "Google.Label.MetadataUnavailable": "标签资料检查未完成。普通日程同步不依赖标签资料。",
+    "Google.Label.MetadataInvalid": "无法验证日历的标签资料；不会发送标签改动。",
+    "Google.Label.RoleDenied": "Google 未允许读取这本日历的访问角色。栖日历不会猜测是否有标签写入权限。",
+    "Google.Label.RoleUnavailable": "未能确认日历的访问角色，目前不能编辑标签。",
+    "Google.Label.ReadOnly": "返回的日历访问角色不能分配标签。这不影响普通日程同步。",
+    "Google.Label.ExistingOnly": "可使用已有标签。新建标签仅限已核实的日历所有者。",
+    "Google.Label.NoStrongValidator": "可使用已有标签。Google 未提供可用于防止覆盖的日历版本，暂不能新建标签。",
+    "Google.Label.AtCapacity": "此日历已到达 Google 的标签上限。请使用已有标签，栖日历不会替换已有标签。",
+    "Google.Label.LegacyUnavailable": "未能读取旧版调色板，不影响已核实的标签。"
+  }
+}

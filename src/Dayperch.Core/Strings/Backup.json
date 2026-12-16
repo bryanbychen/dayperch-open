@@ -1,0 +1,40 @@
+{
+  "en": {
+    "Backup.Open": "Local backup…",
+    "Backup.Explain": "Backups include only saved local plans and preferences. They exclude Google authorization, sync queues, subscriptions, imported calendar files and logs. Local plans are encrypted for the original Windows user on this system; this is not a portable migration backup. Preferences may include category names. Recovery creates a separate new folder and never changes the running app.",
+    "Backup.Export": "Export backup",
+    "Backup.Inspect": "Inspect backup",
+    "Backup.Restore": "Recover to a new folder",
+    "Backup.Close": "Close",
+    "Backup.Type": "Dayperch backup",
+    "Backup.Exported": "Exported and verified. An existing backup is never overwritten.",
+    "Backup.Both": "Verified: saved plans and preferences.",
+    "Backup.Plans": "Verified: saved plans only.",
+    "Backup.Settings": "Verified: saved preferences only.",
+    "Backup.Folder": "Choose a parent folder for the new recovery folder",
+    "Backup.Confirm": "Recover the inspected files to {0}? Nothing will be overwritten.",
+    "Backup.Restored": "Recovered files saved in {0}. Your current profile was not changed. See Help for how to use the recovered files.",
+    "Backup.Failed": "Couldn’t complete the operation. The file may be invalid, protected for another Windows user, or the destination may exist or be unwritable. No existing files were replaced.",
+    "Backup.Activate": "To apply these files, exit Dayperch including its tray icon. Keep a separate copy of the two original files, then copy the recovered files into this exact profile. To undo, exit and put back your originals. Do not apply profiles to an older EXE.",
+    "Backup.Profile": "Active Windows profile folder (not included in backups)"
+  },
+  "zh-CN": {
+    "Backup.Open": "本机备份…",
+    "Backup.Explain": "仅备份已保存的本机待办、日程与偏好设置，不包含 Google 授权、同步队列、订阅、导入日历和日志。待办和日程由当前系统的原 Windows 用户加密，不能用这份备份迁移到其他电脑。偏好设置可能含分类名称。恢复只会新建独立文件夹，不会改动正在运行的软件。",
+    "Backup.Export": "导出备份",
+    "Backup.Inspect": "检查备份",
+    "Backup.Restore": "恢复到新文件夹",
+    "Backup.Close": "关闭",
+    "Backup.Type": "Dayperch 备份",
+    "Backup.Exported": "已导出且验证通过，不会覆盖现有备份。",
+    "Backup.Both": "已验证：含本机待办、日程和偏好设置。",
+    "Backup.Plans": "已验证：仅含本机待办和日程。",
+    "Backup.Settings": "已验证：仅含偏好设置。",
+    "Backup.Folder": "选择新恢复文件夹的上一级目录",
+    "Backup.Confirm": "将已检查的文件恢复到 {0}？不会覆盖任何内容。",
+    "Backup.Restored": "文件已恢复到 {0}。当前配置未改动，请查看帮助了解如何使用恢复文件。",
+    "Backup.Failed": "操作未完成。文件可能损坏、属于其他 Windows 用户，或目标已存在、不可写。未替换任何现有文件。",
+    "Backup.Activate": "如需手动应用恢复文件，先完整退出 Dayperch（包括托盘），另存原来的同名文件，再将恢复文件复制到下方当前配置目录。撤销时退出并放回原文件。不要将新版配置复制给旧版 EXE。",
+    "Backup.Profile": "当前 Windows 配置目录（不会写入备份）"
+  }
+}

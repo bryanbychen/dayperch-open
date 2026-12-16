@@ -1,0 +1,58 @@
+{
+  "en": {
+    "ClockPicker.Open": "Choose time",
+    "ClockPicker.Hour": "Hour",
+    "ClockPicker.Minute": "Minute",
+    "ClockPicker.Apply": "Apply time",
+    "ClockPicker.Hint": "Quick choices use five-minute intervals. Type directly for an exact minute."
+  },
+  "zh-CN": {
+    "ClockPicker.Open": "选择时间",
+    "ClockPicker.Hour": "小时",
+    "ClockPicker.Minute": "分钟",
+    "ClockPicker.Apply": "应用时间",
+    "ClockPicker.Hint": "快选每五分钟一档。直接输入可设置精确分钟。"
+  },
+  "ja-JP": {
+    "ClockPicker.Open": "時刻を選択",
+    "ClockPicker.Hour": "時",
+    "ClockPicker.Minute": "分",
+    "ClockPicker.Apply": "時刻を適用",
+    "ClockPicker.Hint": "クイック選択は 5 分刻みです。正確な分は直接入力できます。"
+  },
+  "ko-KR": {
+    "ClockPicker.Open": "시간 선택",
+    "ClockPicker.Hour": "시",
+    "ClockPicker.Minute": "분",
+    "ClockPicker.Apply": "시간 적용",
+    "ClockPicker.Hint": "빠른 선택은 5분 간격입니다. 정확한 분은 직접 입력할 수 있습니다."
+  },
+  "fr-FR": {
+    "ClockPicker.Open": "Choisir l’heure",
+    "ClockPicker.Hour": "Heure",
+    "ClockPicker.Minute": "Minute",
+    "ClockPicker.Apply": "Appliquer l’heure",
+    "ClockPicker.Hint": "Les choix rapides avancent par cinq minutes. Saisissez l’heure pour une minute précise."
+  },
+  "de-DE": {
+    "ClockPicker.Open": "Uhrzeit wählen",
+    "ClockPicker.Hour": "Stunde",
+    "ClockPicker.Minute": "Minute",
+    "ClockPicker.Apply": "Uhrzeit übernehmen",
+    "ClockPicker.Hint": "Die Schnellauswahl nutzt fünf Minuten. Genaue Minuten können direkt eingegeben werden."
+  },
+  "it-IT": {
+    "ClockPicker.Open": "Scegli l’ora",
+    "ClockPicker.Hour": "Ora",
+    "ClockPicker.Minute": "Minuto",
+    "ClockPicker.Apply": "Applica orario",
+    "ClockPicker.Hint": "La scelta rapida usa intervalli di cinque minuti. Digita direttamente per indicare il minuto esatto."
+  },
+  "ru-RU": {
+    "ClockPicker.Open": "Выбрать время",
+    "ClockPicker.Hour": "Час",
+    "ClockPicker.Minute": "Минута",
+    "ClockPicker.Apply": "Применить время",
+    "ClockPicker.Hint": "Быстрый выбор с шагом в пять минут. Точное время можно ввести вручную."
+  }
+}

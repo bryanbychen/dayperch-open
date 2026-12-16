@@ -1,0 +1,14 @@
+{
+  "en": {
+    "Chrome.Minimize": "Minimize",
+    "Chrome.Maximize": "Maximize",
+    "Chrome.Restore": "Restore",
+    "Chrome.Close": "Close"
+  },
+  "zh-CN": {
+    "Chrome.Minimize": "最小化",
+    "Chrome.Maximize": "最大化",
+    "Chrome.Restore": "还原",
+    "Chrome.Close": "关闭"
+  }
+}

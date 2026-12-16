@@ -1,0 +1,50 @@
+{
+  "en": {
+    "LocalNote.Field": "Notes (optional, only on this PC)",
+    "CalendarNote.Label": "Notes",
+    "LocalNote.Invalid": "Use up to {0} characters and remove unsupported control characters.",
+    "LocalNote.ConvertBlocked": "Remove the event note in Calendar Views before converting this event to a task."
+  },
+  "zh-CN": {
+    "LocalNote.Field": "备注（选填，仅保存在此电脑）",
+    "CalendarNote.Label": "备注",
+    "LocalNote.Invalid": "备注最多 {0} 字，请去掉不支持的控制字符。",
+    "LocalNote.ConvertBlocked": "请先在日历视图删除此日程的备注，再将它转换为待办。"
+  },
+  "ja-JP": {
+    "LocalNote.Field": "メモ（任意、この PC のみに保存）",
+    "CalendarNote.Label": "メモ",
+    "LocalNote.Invalid": "メモは {0} 文字以内で、使用できない制御文字を削除してください。",
+    "LocalNote.ConvertBlocked": "タスクに変換する前に、カレンダービューでこの予定のメモを削除してください。"
+  },
+  "ko-KR": {
+    "LocalNote.Field": "메모(선택 사항, 이 PC에만 저장)",
+    "CalendarNote.Label": "메모",
+    "LocalNote.Invalid": "메모는 {0}자 이내로 작성하고 지원하지 않는 제어 문자를 삭제하세요.",
+    "LocalNote.ConvertBlocked": "할 일로 바꾸기 전에 캘린더 보기에서 이 일정의 메모를 삭제하세요."
+  },
+  "fr-FR": {
+    "LocalNote.Field": "Notes (facultatives, sur ce PC uniquement)",
+    "CalendarNote.Label": "Notes",
+    "LocalNote.Invalid": "Limitez les notes à {0} caractères et retirez les caractères de contrôle non pris en charge.",
+    "LocalNote.ConvertBlocked": "Avant de convertir cet événement en tâche, supprimez sa note dans la vue Calendrier."
+  },
+  "de-DE": {
+    "LocalNote.Field": "Notizen (optional, nur auf diesem PC)",
+    "CalendarNote.Label": "Notizen",
+    "LocalNote.Invalid": "Verwende höchstens {0} Zeichen und entferne nicht unterstützte Steuerzeichen.",
+    "LocalNote.ConvertBlocked": "Entferne vor dem Umwandeln in eine Aufgabe die Notiz des Termins in der Kalenderansicht."
+  },
+  "it-IT": {
+    "LocalNote.Field": "Note (facoltative, solo su questo PC)",
+    "CalendarNote.Label": "Note",
+    "LocalNote.Invalid": "Usa al massimo {0} caratteri e rimuovi i caratteri di controllo non supportati.",
+    "LocalNote.ConvertBlocked": "Prima di convertire l’evento in un’attività, rimuovi la nota nella vista Calendario."
+  },
+  "ru-RU": {
+    "LocalNote.Field": "Заметки (необязательно, только на этом ПК)",
+    "CalendarNote.Label": "Заметки",
+    "LocalNote.Invalid": "Используйте не более {0} символов и удалите неподдерживаемые управляющие символы.",
+    "LocalNote.ConvertBlocked": "Прежде чем преобразовать событие в задачу, удалите его заметку в представлении календаря."
+  }
+}

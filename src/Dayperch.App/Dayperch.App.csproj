@@ -1,0 +1,33 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Dayperch</AssemblyName>
+    <AssemblyTitle>Dayperch</AssemblyTitle>
+    <Product>Dayperch</Product>
+    <Version>1.0.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Dayperch.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DayperchVerification)' == 'true'">
+    <DefineConstants>$(DefineConstants);DAYPERCH_VERIFICATION</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(DayperchVerification)' != 'true'">
+    <Compile Remove="**/*Checks.cs;Verification.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Dayperch.Core/Dayperch.Core.csproj" />
+    <Resource Include="Dayperch.ico" />
+    <EmbeddedResource Include="../../docs/manual.md" LogicalName="Dayperch.Manual.zh-CN" />
+    <EmbeddedResource Include="../../docs/manual.en.md" LogicalName="Dayperch.Manual.en" WithCulture="false" />
+    <EmbeddedResource Include="../../docs/manual.??-??.md" LogicalName="Dayperch.Manual.%(Filename)" WithCulture="false" />
+    <None Include="../../LICENSE" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../NOTICE.md" Link="NOTICE.md" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../third-party/**/*" Link="third-party/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

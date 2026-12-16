@@ -1,0 +1,22 @@
+{
+  "en": {
+    "CalView.DropInvalid": "That drop would make the end precede the start.",
+    "CalView.DropRange": "{0} – {1}",
+    "CalView.UndoMove": "Undo time change",
+    "CalView.UndoMoveHint": "Undo the most recent time change (Ctrl+Z).",
+    "CalView.AdjustRejected": "Time not changed. This event changed elsewhere or could not be saved.",
+    "CalView.AdjustSaved": "Event time saved. Ctrl+Z to undo.",
+    "CalView.AdjustUndone": "The previous event time was restored.",
+    "CalView.UndoRejected": "No change was made. This event has changed since you moved it or could not be saved."
+  },
+  "zh-CN": {
+    "CalView.DropInvalid": "结束时间必须晚于开始时间。",
+    "CalView.DropRange": "{0} 至 {1}",
+    "CalView.UndoMove": "撤销时间调整",
+    "CalView.UndoMoveHint": "撤销上一次时间调整（Ctrl+Z）。",
+    "CalView.AdjustRejected": "未调整时间。此日程可能已从别处改动，或保存失败。",
+    "CalView.AdjustSaved": "已保存日程时间。按 Ctrl+Z 可撤销。",
+    "CalView.AdjustUndone": "已恢复之前的日程时间。",
+    "CalView.UndoRejected": "未更改日程。它可能在移动后有其他编辑，或保存失败。"
+  }
+}

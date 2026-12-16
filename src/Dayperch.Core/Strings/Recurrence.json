@@ -1,0 +1,14 @@
+{
+  "en": {
+    "Recurrence.Rule": "Unsupported recurrence rule. Use one daily, weekly, monthly or yearly rule with standard iCalendar fields.",
+    "Recurrence.Range": "This calendar changes an occurrence and all following instances. Export the two parts as separate series.",
+    "Recurrence.Identity": "A recurring event has a missing or ambiguous identifier. Check UID and RECURRENCE-ID.",
+    "Recurrence.Complexity": "The rule generates too many time combinations. Export a smaller recurrence set."
+  },
+  "zh-CN": {
+    "Recurrence.Rule": "不支持此重复规则。请使用标准 iCalendar 字段，每个事件仅设置一条按日、周、月或年的重复规则。",
+    "Recurrence.Range": "此日历同时更改了某次及其后续的全部日程。请将前后两段分别导出。",
+    "Recurrence.Identity": "重复日程的标识缺失或有歧义，请检查 UID 和 RECURRENCE-ID。",
+    "Recurrence.Complexity": "重复规则中的时间组合过多，请减少组合后重新导出。"
+  }
+}

@@ -1,0 +1,41 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<Window x:Class="Dayperch.App.ImportPreview" x:ClassModifier="internal"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:Dayperch.App"
+ WindowStartupLocation="CenterOwner" ResizeMode="NoResize" ShowInTaskbar="False"
+ Width="478" SizeToContent="Height" MaxHeight="540" Title="{DynamicResource Import.PreviewTitle}"
+ FontFamily="{DynamicResource UiFamily}" FontSize="14" Background="{DynamicResource Surface}"
+ Foreground="{DynamicResource Text}" UseLayoutRounding="True">
+ <Grid x:Name="ChromeRoot" Background="{DynamicResource Surface}">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <local:WindowCaption x:Name="TitleBar"/>
+  <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+  <StackPanel x:Name="Sheet" Background="{DynamicResource Surface}">
+   <StackPanel Margin="24">
+    <DockPanel>
+     <Border x:Name="Stripe" Width="5" CornerRadius="2" Margin="0,2,10,2" Background="{DynamicResource Accent}" Visibility="Collapsed"/>
+     <TextBlock x:Name="Heading" FontSize="21" FontWeight="SemiBold" TextWrapping="Wrap"/>
+    </DockPanel>
+    <DockPanel Margin="0,6,0,13">
+     <Button DockPanel.Dock="Right" x:Name="Range" Style="{StaticResource Info}" AutomationProperties.Name="{DynamicResource Import.DateRange}"/>
+     <TextBlock x:Name="Summary" FontSize="14" VerticalAlignment="Center" TextWrapping="Wrap"/>
+    </DockPanel>
+    <Border Background="{DynamicResource Tint}" CornerRadius="12" Padding="14,9">
+     <StackPanel x:Name="Samples"/>
+    </Border>
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,0">
+     <CheckBox x:Name="Track" Content="{DynamicResource Import.Track}" Click="TrackingChanged"/>
+     <Button x:Name="ModeHint" Style="{StaticResource Info}" AutomationProperties.Name="{DynamicResource Import.Mode}"/>
+    </StackPanel>
+   </StackPanel>
+  </StackPanel>
+ </ScrollViewer>
+ <Border Grid.Row="2" x:Name="DialogActions" Style="{StaticResource DialogFooter}">
+    <WrapPanel HorizontalAlignment="Right">
+     <Button Content="{DynamicResource Import.Cancel}" IsCancel="True" Padding="14,6" Margin="0,0,8,0"/>
+     <Button x:Name="Confirm" Style="{StaticResource Primary}" Click="Accept"/>
+    </WrapPanel>
+ </Border>
+ </Grid>
+</Window>

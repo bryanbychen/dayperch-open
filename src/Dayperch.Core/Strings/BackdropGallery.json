@@ -1,0 +1,66 @@
+{
+  "en": {
+    "Personalization.PhotoSlot": "Picture {0}",
+    "Personalization.PhotoGalleryFull": "You can keep up to {0} pictures. Remove one to make room.",
+    "Personalization.PhotoBatchFailed": "Nothing was imported. Check the selected pictures and try again.",
+    "Personalization.ImportPhotos": "Import pictures…",
+    "Personalization.RemoveSelectedPhoto": "Remove selected picture",
+    "Personalization.BackgroundGallery": "Backgrounds"
+  },
+  "zh-CN": {
+    "Personalization.PhotoSlot": "图片 {0}",
+    "Personalization.PhotoGalleryFull": "最多可保留 {0} 张图片。移除一张后再导入。",
+    "Personalization.PhotoBatchFailed": "未导入任何图片。请检查所选图片后重试。",
+    "Personalization.ImportPhotos": "导入图片…",
+    "Personalization.RemoveSelectedPhoto": "移除选中的图片",
+    "Personalization.BackgroundGallery": "背景"
+  },
+  "ja-JP": {
+    "Personalization.PhotoSlot": "画像 {0}",
+    "Personalization.PhotoGalleryFull": "画像は {0} 枚まで保存できます。追加するには 1 枚削除してください。",
+    "Personalization.PhotoBatchFailed": "画像は読み込まれませんでした。選んだ画像を確認して再試行してください。",
+    "Personalization.ImportPhotos": "画像を読み込む…",
+    "Personalization.RemoveSelectedPhoto": "選択した画像を削除",
+    "Personalization.BackgroundGallery": "背景"
+  },
+  "ko-KR": {
+    "Personalization.PhotoSlot": "사진 {0}",
+    "Personalization.PhotoGalleryFull": "사진을 최대 {0}장까지 보관할 수 있습니다. 한 장을 제거한 뒤 추가하세요.",
+    "Personalization.PhotoBatchFailed": "사진을 가져오지 않았습니다. 선택한 사진을 확인하고 다시 시도하세요.",
+    "Personalization.ImportPhotos": "사진 가져오기…",
+    "Personalization.RemoveSelectedPhoto": "선택한 사진 제거",
+    "Personalization.BackgroundGallery": "배경"
+  },
+  "fr-FR": {
+    "Personalization.PhotoSlot": "Image {0}",
+    "Personalization.PhotoGalleryFull": "Vous pouvez conserver jusqu’à {0} images. Retirez-en une pour libérer une place.",
+    "Personalization.PhotoBatchFailed": "Aucune image n’a été importée. Vérifiez les images choisies, puis réessayez.",
+    "Personalization.ImportPhotos": "Importer des images…",
+    "Personalization.RemoveSelectedPhoto": "Retirer l’image sélectionnée",
+    "Personalization.BackgroundGallery": "Arrière-plans"
+  },
+  "de-DE": {
+    "Personalization.PhotoSlot": "Bild {0}",
+    "Personalization.PhotoGalleryFull": "Du kannst bis zu {0} Bilder speichern. Entferne eines, um Platz zu schaffen.",
+    "Personalization.PhotoBatchFailed": "Es wurden keine Bilder importiert. Prüfe die ausgewählten Bilder und versuche es erneut.",
+    "Personalization.ImportPhotos": "Bilder importieren…",
+    "Personalization.RemoveSelectedPhoto": "Ausgewähltes Bild entfernen",
+    "Personalization.BackgroundGallery": "Hintergründe"
+  },
+  "it-IT": {
+    "Personalization.PhotoSlot": "Immagine {0}",
+    "Personalization.PhotoGalleryFull": "Puoi conservare fino a {0} immagini. Rimuovine una per fare spazio.",
+    "Personalization.PhotoBatchFailed": "Nessuna immagine importata. Controlla le immagini selezionate e riprova.",
+    "Personalization.ImportPhotos": "Importa immagini…",
+    "Personalization.RemoveSelectedPhoto": "Rimuovi l’immagine selezionata",
+    "Personalization.BackgroundGallery": "Sfondi"
+  },
+  "ru-RU": {
+    "Personalization.PhotoSlot": "Изображение {0}",
+    "Personalization.PhotoGalleryFull": "Можно сохранить до {0} изображений. Удалите одно, чтобы освободить место.",
+    "Personalization.PhotoBatchFailed": "Изображения не импортированы. Проверьте выбранные файлы и повторите попытку.",
+    "Personalization.ImportPhotos": "Импортировать изображения…",
+    "Personalization.RemoveSelectedPhoto": "Удалить выбранное изображение",
+    "Personalization.BackgroundGallery": "Фоны"
+  }
+}

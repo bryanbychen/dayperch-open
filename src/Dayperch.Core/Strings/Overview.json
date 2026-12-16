@@ -1,0 +1,24 @@
+{
+  "en": {
+    "Overview.Open": "Upcoming agenda",
+    "Overview.Range": "Next {0} days",
+    "Overview.Horizon": "Agenda date range",
+    "Overview.Empty": "Nothing scheduled in this period.",
+    "Overview.NoNext": "No upcoming timed events in this period.",
+    "Overview.Next": "Next: {0} · in {1}",
+    "Overview.DaysHours": "{0} d {1} h",
+    "Overview.HoursMinutes": "{0} h {1} min",
+    "Overview.Minutes": "{0} min"
+  },
+  "zh-CN": {
+    "Overview.Open": "未来议程",
+    "Overview.Range": "未来 {0} 天",
+    "Overview.Horizon": "议程日期范围",
+    "Overview.Empty": "这段时间暂无安排。",
+    "Overview.NoNext": "这段时间没有即将开始的定时日程。",
+    "Overview.Next": "下一场：{0} · 还有 {1}",
+    "Overview.DaysHours": "{0} 天 {1} 小时",
+    "Overview.HoursMinutes": "{0} 小时 {1} 分钟",
+    "Overview.Minutes": "{0} 分钟"
+  }
+}

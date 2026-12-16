@@ -1,0 +1,30 @@
+{
+  "en": {
+    "TaskSchedule.DialogTitle": "Schedule task",
+    "TaskSchedule.DialogDeadline": "Deadline (unchanged): {0}",
+    "TaskSchedule.DialogStartDate": "Start date",
+    "TaskSchedule.DialogStartTime": "Start time (HH:mm)",
+    "TaskSchedule.DialogEndDate": "End date",
+    "TaskSchedule.DialogEndTime": "End time (HH:mm)",
+    "TaskSchedule.DialogSave": "Save schedule",
+    "TaskSchedule.DialogComplete": "Mark complete",
+    "TaskSchedule.DialogReopen": "Reopen task",
+    "TaskSchedule.DialogUnschedule": "Remove schedule, keep task",
+    "TaskSchedule.DialogCancel": "Cancel",
+    "TaskSchedule.DialogInvalid": "Enter valid dates and 24-hour times. End must be after start, at most 24 hours later."
+  },
+  "zh-CN": {
+    "TaskSchedule.DialogTitle": "安排待办",
+    "TaskSchedule.DialogDeadline": "截止时间（不会修改）：{0}",
+    "TaskSchedule.DialogStartDate": "开始日期",
+    "TaskSchedule.DialogStartTime": "开始时间（HH:mm）",
+    "TaskSchedule.DialogEndDate": "结束日期",
+    "TaskSchedule.DialogEndTime": "结束时间（HH:mm）",
+    "TaskSchedule.DialogSave": "保存安排",
+    "TaskSchedule.DialogComplete": "标为已完成",
+    "TaskSchedule.DialogReopen": "重新打开待办",
+    "TaskSchedule.DialogUnschedule": "取消安排，保留待办",
+    "TaskSchedule.DialogCancel": "取消",
+    "TaskSchedule.DialogInvalid": "请输入有效日期和 24 小时时间。结束须晚于开始，时长不能超过 24 小时。"
+  }
+}

@@ -1,0 +1,135 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<Window x:Class="Dayperch.App.GoogleSyncWindow" x:ClassModifier="internal"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:Dayperch.App"
+ Title="{DynamicResource Google.Title}" Width="790" Height="720" MinWidth="550" MinHeight="450"
+ WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="CanResize"
+ Background="{DynamicResource Surface}" Foreground="{DynamicResource Text}" FontFamily="{DynamicResource UiFamily}">
+ <Grid x:Name="ChromeRoot" Background="{DynamicResource Surface}">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <local:WindowCaption x:Name="TitleBar"/>
+  <Border Grid.Row="1" x:Name="ConnectionBanner" Background="{DynamicResource Tint}" BorderBrush="{DynamicResource Border}"
+          BorderThickness="0,0,0,1" Padding="25,10" Visibility="Collapsed">
+   <StackPanel>
+    <TextBlock x:Name="ConnectionHeading" TextWrapping="Wrap" FontWeight="SemiBold" AutomationProperties.LiveSetting="Polite"/>
+    <TextBlock x:Name="ConnectionDetail" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap" Margin="0,3,0,0" Foreground="{DynamicResource Text}"/>
+   </StackPanel>
+  </Border>
+  <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+   <StackPanel Margin="25,18,25,14">
+    <TextBlock x:Name="ModeTitle" Text="{DynamicResource Google.Title}" FontSize="25" FontWeight="SemiBold"/>
+    <Border Background="{DynamicResource Tint}" Padding="12,11" CornerRadius="7" Margin="0,12,0,7">
+     <TextBlock x:Name="ScopeNotice" Text="{DynamicResource Google.Scope}" TextWrapping="Wrap" Foreground="{DynamicResource Text}"/>
+    </Border>
+    <StackPanel x:Name="LiveGate">
+     <CheckBox x:Name="TestAccount" Margin="0,6,0,5" Content="{DynamicResource Google.TestAccount}" Click="GateChanged"/>
+     <WrapPanel Margin="0,4,0,5">
+      <Button x:Name="SignInButton" Content="{DynamicResource Google.Connect}" Click="Connect" Padding="12,7" Margin="0,0,6,6"/>
+      <Button x:Name="DisconnectButton" Style="{StaticResource DialogDanger}" Content="{DynamicResource Google.Disconnect}" Click="Disconnect" Padding="12,7" Margin="0,0,6,6"/>
+      <Button x:Name="CreateButton" Content="{DynamicResource Google.CreateCalendar}" Click="CreateTarget" Padding="12,7" Margin="0,0,6,6"/>
+      <Button x:Name="DemoButton" Visibility="Collapsed" Content="{DynamicResource Google.Demo}" Click="OpenDemo" Padding="12,7" Margin="0,0,6,6"/>
+     </WrapPanel>
+     <StackPanel x:Name="RecoverBox" Visibility="Collapsed" Margin="0,3,0,8">
+      <TextBlock x:Name="RecoveryHelp" TextWrapping="Wrap" Margin="0,0,0,6"/>
+      <DockPanel>
+       <Button DockPanel.Dock="Right" x:Name="RecoverButton" Content="{DynamicResource Google.Recover}" Click="RecoverTarget" Padding="12,6" Margin="6,0,0,0"/>
+       <TextBox x:Name="CalendarIdBox" MinHeight="36" MaxLength="256" AutomationProperties.Name="{DynamicResource Google.CalendarId}"
+                ToolTip="{DynamicResource Google.CalendarId}"/>
+      </DockPanel>
+     </StackPanel>
+    </StackPanel>
+    <DockPanel Margin="0,6,0,8">
+
+     <TextBlock x:Name="TargetLabel" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap"
+                FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,8,0"/>
+    </DockPanel>
+    <TextBlock Text="{DynamicResource Google.NoTaskSync}" TextWrapping="Wrap" Margin="0,0,0,6"/>
+    <TextBlock x:Name="SyncHealth" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" Margin="0,0,0,8"/>
+    <ListBox x:Name="Events" MinHeight="70" MaxHeight="255" SelectionChanged="SelectionChanged"
+             Foreground="{DynamicResource Text}" Background="{DynamicResource Background}" BorderBrush="{DynamicResource Border}"
+             ScrollViewer.HorizontalScrollBarVisibility="Disabled" AutomationProperties.Name="{DynamicResource Google.EventList}">
+     <ListBox.ItemTemplate><DataTemplate>
+      <TextBlock Text="{Binding Label}" TextWrapping="Wrap" AutomationProperties.Name="{Binding Label}"/>
+     </DataTemplate></ListBox.ItemTemplate>
+    </ListBox>
+    <TextBlock x:Name="RowFailure" TextWrapping="Wrap" Margin="0,6" Visibility="Collapsed" AutomationProperties.LiveSetting="Polite"/>
+    <Border x:Name="ConflictPanel" Margin="0,8" Padding="12,8" BorderThickness="1" CornerRadius="7"
+            BorderBrush="{DynamicResource Border}" Background="{DynamicResource Tint}" Visibility="Collapsed">
+     <StackPanel>
+      <TextBlock Text="{DynamicResource Google.Row.Conflict}" FontWeight="SemiBold"/>
+      <TextBlock x:Name="Versions" TextWrapping="Wrap" Margin="0,4" AutomationProperties.LiveSetting="Polite"/>
+      <WrapPanel>
+     <Button x:Name="RemoteButton" Content="{DynamicResource Google.AcceptRemote}" Click="AcceptRemote" Padding="12,6" Margin="0,0,6,5"/>
+     <Button x:Name="LocalButton" Content="{DynamicResource Google.KeepLocal}" Click="KeepLocal" Padding="12,6" Margin="0,0,6,5"/>
+      </WrapPanel>
+     </StackPanel>
+    </Border>
+    <WrapPanel Margin="0,3,0,4">
+     <Button x:Name="EditButton" Content="{DynamicResource Google.Edit}" Click="Edit" Padding="12,6" Margin="0,0,6,5"/>
+     <Button x:Name="DeleteButton" Style="{StaticResource DialogDanger}" Content="{DynamicResource Google.Delete}" Click="Delete" Padding="12,6" Margin="0,0,6,5"/>
+     <Button x:Name="RetryRowButton" Content="{DynamicResource Google.RetryRow}" Click="RetryRow" Padding="12,6" Margin="0,0,6,5"/>
+     <Button x:Name="DropLabelButton" Visibility="Collapsed" Content="{DynamicResource Google.Color.DropQueued}"
+             Click="DropQueuedLabel" Padding="12,6" Margin="0,0,6,5"/>
+     <Button x:Name="DemoPhoneButton" Content="{DynamicResource Google.DemoPhone}" Click="SimulatePhone" Visibility="Collapsed" Padding="12,6" Margin="0,0,6,5"/>
+    </WrapPanel>
+    <Border Style="{StaticResource Divider}"/>
+    <StackPanel x:Name="EditorPanel">
+     <TextBlock x:Name="FormTitle" Text="{DynamicResource Google.NewEvent}" FontSize="18" FontWeight="SemiBold" Margin="0,4,0,6"/>
+     <TextBlock Text="{DynamicResource Google.EventTitle}"/>
+     <TextBox x:Name="EventTitle" FontFamily="{DynamicResource ReadingFamily}" MaxLength="180" MinHeight="36" Margin="0,4,0,12" AutomationProperties.Name="{DynamicResource Google.EventTitle}"/>
+     <Grid>
+      <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <StackPanel Margin="0,0,6,0">
+       <TextBlock Text="{DynamicResource Google.Start}" Margin="0,0,0,4"/>
+       <DockPanel><TextBox x:Name="StartClock" Typography.NumeralAlignment="Tabular" Width="106" HorizontalContentAlignment="Center" Margin="8,0,0,0" DockPanel.Dock="Right" MaxLength="8"
+                            AutomationProperties.Name="{DynamicResource Google.StartClock}" ToolTip="HH:mm:ss"/>
+        <DatePicker x:Name="StartDate" MinWidth="102" AutomationProperties.Name="{DynamicResource Google.Start}"/>
+       </DockPanel>
+      </StackPanel>
+      <StackPanel Grid.Column="1" Margin="6,0,0,0">
+       <TextBlock Text="{DynamicResource Google.End}" Margin="0,0,0,4"/>
+       <DockPanel><TextBox x:Name="EndClock" Typography.NumeralAlignment="Tabular" Width="106" HorizontalContentAlignment="Center" Margin="8,0,0,0" DockPanel.Dock="Right" MaxLength="8"
+                            AutomationProperties.Name="{DynamicResource Google.EndClock}" ToolTip="HH:mm:ss"/>
+        <DatePicker x:Name="EndDate" MinWidth="102" AutomationProperties.Name="{DynamicResource Google.End}"/>
+       </DockPanel>
+      </StackPanel>
+     </Grid>
+     <StackPanel Margin="0,8,0,0">
+      <TextBlock Text="{DynamicResource Google.Color.Title}"/>
+      <ComboBox x:Name="EventLabelChoice" Margin="0,4,0,4" MinHeight="36"
+                AutomationProperties.Name="{DynamicResource Google.Color.Title}">
+       <ComboBox.ItemTemplate>
+        <DataTemplate>
+         <StackPanel Orientation="Horizontal">
+          <Border Width="14" Height="14" CornerRadius="3" Margin="0,0,8,0"
+                  Background="{Binding Swatch}" BorderThickness="1" BorderBrush="{DynamicResource Border}"/>
+          <TextBlock Text="{Binding Caption}" AutomationProperties.Name="{Binding Caption}" TextWrapping="Wrap"/>
+         </StackPanel>
+        </DataTemplate>
+       </ComboBox.ItemTemplate>
+      </ComboBox>
+      <TextBlock x:Name="ColorBoundary" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" Margin="0,1,0,4"/>
+     </StackPanel>
+    </StackPanel>
+   </StackPanel>
+  </ScrollViewer>
+  <Border Grid.Row="3" x:Name="DialogActions" Style="{StaticResource DialogFooter}">
+   <StackPanel>
+    <WrapPanel Margin="0,0,0,4">
+     <Button x:Name="SyncButton" Style="{StaticResource Primary}" Content="{DynamicResource Google.Sync}" Click="Sync" Padding="14,7" Margin="0,0,8,4"/>
+    <Button x:Name="ReadOnlyButton" HorizontalAlignment="Left" Padding="12,6" Margin="0,0,8,4"
+            Content="{DynamicResource Google.PullOnly}" AutomationProperties.HelpText="{DynamicResource Google.PullOnlyHint}"
+            Click="PullOnly"/>
+      <Button x:Name="SaveButton" Style="{StaticResource Primary}" Content="{DynamicResource Google.SaveLocal}" Click="Save" Padding="13,7" Margin="0,0,6,6"/>
+      <Button x:Name="ResetButton" Content="{DynamicResource Google.Clear}" Click="Reset" Padding="13,7" Margin="0,0,6,6"/>
+    </WrapPanel>
+   <DockPanel>
+    <Button x:Name="CancelWorkButton" DockPanel.Dock="Right" Click="CancelWork" Visibility="Collapsed"
+            Content="{DynamicResource Google.Cancel}" Padding="9,5" Margin="9,0,0,0"/>
+    <TextBlock x:Name="Status" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" VerticalAlignment="Center" />
+   </DockPanel>
+   </StackPanel>
+  </Border>
+ </Grid>
+</Window>

@@ -1,0 +1,62 @@
+{
+  "en": {
+    "Tour.EventDetails.Title": "Event color and notes",
+    "Tour.EventDetails.Body": "After the tour, New event lets you choose a color and add an optional note. Try the button now; no editor will open and nothing is saved.",
+    "Tour.Gallery.Title": "Choose a background",
+    "Tour.Gallery.Body": "After the tour, use Import pictures to add several images, then select a card to preview it. Try the button now; no files will open."
+  },
+  "zh-CN": {
+    "Tour.EventDetails.Title": "日程颜色与备注",
+    "Tour.EventDetails.Body": "教程结束后，点「新建日程」即可选颜色和填写备注。现在可以试点，练习不会打开编辑器或保存内容。",
+    "Tour.Gallery.Title": "选择背景",
+    "Tour.Gallery.Body": "教程结束后，点「导入图片」可添加多张图片，再点卡片预览。现在可以试点，练习不会打开文件。"
+  },
+  "ja-JP": {
+    "Tour.EventDetails.Title": "予定の色とメモ",
+    "Tour.EventDetails.Body": "ガイド終了後は「予定を追加」で色を選び、メモを入力できます。今はボタンを試せますが、編集画面は開かず、何も保存されません。",
+    "Tour.Gallery.Title": "背景を選ぶ",
+    "Tour.Gallery.Body": "ガイド終了後は画像をまとめて取り込み、カードを選んでプレビューできます。今はボタンを押してもファイルは開きません。"
+  },
+  "ko-KR": {
+    "Tour.EventDetails.Title": "일정 색상과 메모",
+    "Tour.EventDetails.Body": "안내가 끝나면 새 일정에서 색상을 선택하고 메모를 추가할 수 있습니다. 지금 눌러도 편집기가 열리거나 저장되지 않습니다.",
+    "Tour.Gallery.Title": "배경 선택",
+    "Tour.Gallery.Body": "안내가 끝나면 이미지를 여러 장 가져와 카드를 눌러 미리 볼 수 있습니다. 지금 눌러도 파일은 열리지 않습니다."
+  },
+  "fr-FR": {
+    "Tour.EventDetails.Title": "Couleur et note d’un événement",
+    "Tour.EventDetails.Body": "Après la visite, créez un événement pour choisir sa couleur et ajouter une note. Ici, le bouton n’ouvre pas l’éditeur et rien n’est enregistré.",
+    "Tour.Gallery.Title": "Choisir un arrière-plan",
+    "Tour.Gallery.Body": "Après la visite, importez plusieurs images puis choisissez une carte pour l’aperçu. Ici, le bouton n’ouvre aucun fichier."
+  },
+  "de-DE": {
+    "Tour.EventDetails.Title": "Farbe und Notiz eines Termins",
+    "Tour.EventDetails.Body": "Nach der Tour kannst du bei einem neuen Termin eine Farbe und eine Notiz hinzufügen. Hier öffnet sich kein Editor und nichts wird gespeichert.",
+    "Tour.Gallery.Title": "Hintergrund auswählen",
+    "Tour.Gallery.Body": "Nach der Tour kannst du mehrere Bilder importieren und per Karte eine Vorschau ansehen. Hier öffnet die Schaltfläche keine Dateien."
+  },
+  "it-IT": {
+    "Tour.EventDetails.Title": "Colore e nota dell’evento",
+    "Tour.EventDetails.Body": "Dopo il tour, crea un evento per scegliere un colore e aggiungere una nota. Ora il pulsante non apre l’editor e non salva nulla.",
+    "Tour.Gallery.Title": "Scegliere uno sfondo",
+    "Tour.Gallery.Body": "Dopo il tour, importa più immagini e seleziona una scheda per l’anteprima. Ora il pulsante non apre alcun file."
+  },
+  "ru-RU": {
+    "Tour.EventDetails.Title": "Цвет и заметка события",
+    "Tour.EventDetails.Body": "После знакомства при создании события можно выбрать цвет и добавить заметку. Сейчас кнопка не откроет редактор и ничего не сохранит.",
+    "Tour.Gallery.Title": "Выбор фона",
+    "Tour.Gallery.Body": "После знакомства можно импортировать несколько изображений и выбрать карточку для просмотра. Сейчас кнопка не откроет файлы."
+  },
+  "es-ES": {
+    "Tour.EventDetails.Title": "Color y nota del evento",
+    "Tour.EventDetails.Body": "Después del recorrido, puedes elegir un color y añadir una nota al crear un evento. Aquí el botón no abre el editor ni guarda nada.",
+    "Tour.Gallery.Title": "Elegir un fondo",
+    "Tour.Gallery.Body": "Después del recorrido, importa varias imágenes y selecciona una tarjeta para ver la vista previa. Aquí el botón no abre archivos."
+  },
+  "pt-BR": {
+    "Tour.EventDetails.Title": "Cor e nota do evento",
+    "Tour.EventDetails.Body": "Depois do tour, crie um evento para escolher uma cor e adicionar uma nota. Aqui o botão não abre o editor nem salva nada.",
+    "Tour.Gallery.Title": "Escolher plano de fundo",
+    "Tour.Gallery.Body": "Depois do tour, importe várias imagens e selecione um cartão para visualizar. Aqui o botão não abre arquivos."
+  }
+}
