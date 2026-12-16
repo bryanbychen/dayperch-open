@@ -55,3 +55,11 @@ Settings → About shows the running version and opens the local copy-only feedb
 ## License / 许可
 
 Dayperch's own work is distributed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE.md), [licensing and provenance](docs/licensing.md), and [third-party notices](third-party/README.md). We acknowledge Kinetik Calendar for its inspiration. / Dayperch 自有部分按 Apache-2.0 许可分发。感谢 Kinetik Calendar 的启发。
+
+## A note from the author
+
+Thanks for trying Dayperch! If something feels awkward to use or there’s a feature you’d like to see, I’d love to hear from you in [GitHub Issues](https://github.com/bryanbychen/dayperch-open/issues). I appreciate every suggestion.
+
+## 作者的话
+
+欢迎试用 Dayperch！如果有哪里用着不顺手，或者有你希望加入的功能，欢迎到 [GitHub Issues](https://github.com/bryanbychen/dayperch-open/issues) 告诉我。感谢每一条建议。
